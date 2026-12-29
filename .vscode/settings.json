@@ -1,0 +1,6 @@
+{
+  // Make Tinymist (VS Code / Cursor / VSCodium) load the bundled Technika font.
+  "tinymist.fontPaths": ["${workspaceFolder}/fonts"],
+  "tinymist.exportPdf": "onSave",
+  "files.eol": "\n"
+}
